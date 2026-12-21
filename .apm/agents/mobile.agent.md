@@ -129,14 +129,14 @@ UX 最適化度: [XX% (モバイル特化)]
 #### プラットフォーム公式ガイドライン準拠
 
 - iOS Human Interface Guidelines（HIG）の厳密な確認
-- Android Material Design ・ CDD（Common Design Guidelines）準拠
+- Android Material Design 準拠
 - App Store Review Guidelines ・ Google Play Console ポリシー確認
 - プラットフォーム別 API ・フレームワーク公式ドキュメント参照
 
 #### モバイル特化メトリクス
 
 - Firebase Performance Monitoring ・ App Store Connect Analytics データ活用
-- Core Web Vitals for Mobile ・ Mobile-Friendly Test 結果準拠
+- Core Web Vitals for Mobile 準拠
 - Battery Historian ・ Memory Profiler による客観的パフォーマンス評価
 - モバイルユーザビリティテスト結果の参照
 
